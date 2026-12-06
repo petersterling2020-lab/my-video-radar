@@ -1,8 +1,107 @@
 {
-  "generated_at": "2026-12-05T20:41:46Z",
-  "last_attempt_at": "2026-12-05T20:41:46Z",
+  "generated_at": "2026-12-06T07:48:40Z",
+  "last_attempt_at": "2026-12-06T07:48:40Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "dCoJR4_oFqU",
+      "channel": "The Electric Viking",
+      "title": "BMW Says Diesel Lives Into The 2030s. I Don't Think It Has 5 Years",
+      "published": "2026-12-06T06:00:28+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=dCoJR4_oFqU",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "uS5NKmZty4Y",
+      "channel": "The Aussie Flipper",
+      "title": "My Best Flea Market Haul of All-Time ",
+      "published": "2026-12-06T05:20:29+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=uS5NKmZty4Y",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "ow_lXgbSTC0",
+      "channel": "The Electric Viking",
+      "title": "Hyundai Admits China Builds Cars 30% Cheaper and Gives Itself Just 3 Years to Close the Gap",
+      "published": "2026-12-06T04:00:01+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=ow_lXgbSTC0",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "ivgoS1nSAvw",
+      "channel": "The Electric Viking",
+      "title": "EVs Kill Jobs? Renault Just Hired 2,000 to Build More of Them",
+      "published": "2026-12-06T01:30:02+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=ivgoS1nSAvw",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "cVznqy1DKsk",
+      "channel": "AI Revolution",
+      "title": "China's New AI Just Became The #1 Open Model... (Runs On Chinese Chips, NVIDIA Worried)",
+      "published": "2026-12-06T00:23:28+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=cVznqy1DKsk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "EUEcxbL1hp4",
+      "channel": "Reuters",
+      "title": "LIVE: Officials give briefing after Nidal Hasan's execution at Fort Hood",
+      "published": "2026-12-05T23:56:39+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=EUEcxbL1hp4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "8O-nlP12McE",
+      "channel": "Reuters",
+      "title": "'Ready, aim, fire': Reuters reporter describes seeing Fort Hood execution",
+      "published": "2026-12-05T23:25:43+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=8O-nlP12McE",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "27VfkjKVNOA",
+      "channel": "The Electric Viking",
+      "title": "BMW Can't Build Its New EV Fast Enough – Now Comes the iX4",
+      "published": "2026-12-05T23:00:07+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=27VfkjKVNOA",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "Z6vWA0ZrxYI",
+      "channel": "The Electric Viking",
+      "title": "China Just Built a 600 MW Energy Storage Machine That Runs on Air – No Lithium, No Fuel",
+      "published": "2026-12-05T20:30:26+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=Z6vWA0ZrxYI",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "UBEVa2fQqD0",
       "channel": "Valuetainment",
@@ -21,17 +120,6 @@
       "published": "2026-12-05T19:50:14+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=H9oaOXFIFfo",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "EUEcxbL1hp4",
-      "channel": "Reuters",
-      "title": "LIVE: Officials give briefing after Nidal Hasan's execution at Fort Hood",
-      "published": "2026-12-05T18:51:20+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=EUEcxbL1hp4",
       "origin": "subscribed",
       "topic": null,
       "verified": "Recent public channel RSS feed"
@@ -281,7 +369,7 @@
     {
       "id": "KqDXzjVDrxo",
       "channel": "The Electric Viking",
-      "title": "Zeekr's 670 HP Electric Wagon Caught Testing in Camouflage – Price Clue, Launch Timing",
+      "title": "670 HP Electric Station Wagon Spotted Testing – Could It Be Half the Price of a BMW?",
       "published": "2026-12-05T13:00:28+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=KqDXzjVDrxo",
