@@ -1,8 +1,162 @@
 {
-  "generated_at": "2026-12-16T21:14:21Z",
-  "last_attempt_at": "2026-12-16T21:14:21Z",
+  "generated_at": "2026-12-17T06:07:34Z",
+  "last_attempt_at": "2026-12-17T06:07:34Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "fRbwRNT4c_s",
+      "channel": "Reuters",
+      "title": "World’s China drug habit risks painful withdrawal",
+      "published": "2026-12-17T05:43:14+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=fRbwRNT4c_s",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "9mJsXYdC30Y",
+      "channel": "Reuters",
+      "title": "LIVE: Rescue operations continue at a coal mine in India",
+      "published": "2026-12-17T05:35:43+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=9mJsXYdC30Y",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "o1HuSRO9ex8",
+      "channel": "Reuters",
+      "title": "LIVE: Protesters gather ahead of Sara Duterte impeachment verdict",
+      "published": "2026-12-17T05:17:57+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=o1HuSRO9ex8",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "mT9uX1P_W44",
+      "channel": "Reuters",
+      "title": "Police recover $200 million in stolen Nvidia chips",
+      "published": "2026-12-17T04:23:12+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=mT9uX1P_W44",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "Q2CY0I0vIi8",
+      "channel": "Reuters",
+      "title": "Bush honors retiring Senator McConnell at portrait unveiling",
+      "published": "2026-12-17T02:22:28+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=Q2CY0I0vIi8",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "gW7x5jWb3jI",
+      "channel": "Reuters",
+      "title": "NYC safety bill could disrupt Amazon's low-cost delivery model",
+      "published": "2026-12-17T01:07:29+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=gW7x5jWb3jI",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "rvJUApu_i-4",
+      "channel": "Reuters",
+      "title": "Robert Downey Jr. gets Hollywood star before his ‘Doctor Doom’ debut",
+      "published": "2026-12-17T00:07:24+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=rvJUApu_i-4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "ULNy_F9_aIc",
+      "channel": "Reuters",
+      "title": "Departing UN chief Guterres blames big powers for war-ridden world",
+      "published": "2026-12-16T23:31:20+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=ULNy_F9_aIc",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "rc7L2E1RKfc",
+      "channel": "Reuters",
+      "title": "Trans rights supporters protest 'Harry Potter' TV series premiere in London",
+      "published": "2026-12-16T23:13:40+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=rc7L2E1RKfc",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "Y9R-CZF11LE",
+      "channel": "Reuters",
+      "title": "⭐️ Robert Downey Jr. gets his Hollywood star",
+      "published": "2026-12-16T23:06:59+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=Y9R-CZF11LE",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "K0WV83xGyLg",
+      "channel": "Reuters",
+      "title": "LIVE: Republican Mitch McConnell honored with portrait",
+      "published": "2026-12-16T21:39:27+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=K0WV83xGyLg",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "hcutGpGssTo",
+      "channel": "Reuters",
+      "title": "Zelenskiy tears up recalling puppy gift from boxer Crawford",
+      "published": "2026-12-16T21:37:30+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=hcutGpGssTo",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "BrVexJqjbLI",
+      "channel": "Reuters",
+      "title": "LIVE: Canadian Prime Minister Carney speaks at year-end news conference",
+      "published": "2026-12-16T21:19:43+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=BrVexJqjbLI",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "GRFg_9eiSEM",
+      "channel": "Reuters",
+      "title": "Ukraine POW exchange, Google Settlement and Israel protest crackdown | Reuters World News",
+      "published": "2026-12-16T21:12:06+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=GRFg_9eiSEM",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "cKXDgo2ssV4",
       "channel": "Valuetainment",
@@ -147,17 +301,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "K0WV83xGyLg",
-      "channel": "Reuters",
-      "title": "LIVE: Republican Mitch McConnell honored with portrait",
-      "published": "2026-12-16T19:48:45+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=K0WV83xGyLg",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "amddPz1GJRM",
       "channel": "Reuters",
       "title": "Emotional homecoming for Ukrainian prisoners of war in major Russia swap",
@@ -197,17 +340,6 @@
       "published": "2026-12-16T18:32:39+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=qsulF7Uv0Zo",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "BrVexJqjbLI",
-      "channel": "Reuters",
-      "title": "LIVE: Canadian Prime Minister Carney speaks at year-end news conference",
-      "published": "2026-12-16T18:30:47+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=BrVexJqjbLI",
       "origin": "subscribed",
       "topic": null,
       "verified": "Recent public channel RSS feed"
@@ -19672,138 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "AGOdfoNf40o",
-      "channel": "Reuters",
-      "title": "Wall Street ends mixed after Nvidia earnings; Anthropic prices IPO",
-      "published": "2026-11-19T01:29:18+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=AGOdfoNf40o",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "-gjVcmI3kcM",
-      "channel": "Reuters",
-      "title": "Fed's Barr says rate rises likely like ahead",
-      "published": "2026-11-19T01:29:15+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=-gjVcmI3kcM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "pLWAfjR4uXY",
-      "channel": "The Electric Viking",
-      "title": "Tesla's Berlin battery plan would make Model Y about 90% European",
-      "published": "2026-11-19T01:15:34+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=pLWAfjR4uXY",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "ID6lSrUtsXU",
-      "channel": "BBC News",
-      "title": "Democrats win Alaska after Trump says voters chose wrong Dan Sullivan. #BBCNews",
-      "published": "2026-11-19T01:14:19+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=ID6lSrUtsXU",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "WOZHbSNMRko",
-      "channel": "Reuters",
-      "title": "US intelligence chief says threats from Iran have increased substantially",
-      "published": "2026-11-19T01:03:21+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=WOZHbSNMRko",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "_ZITrE6aZqk",
-      "channel": "Valuetainment",
-      "title": "They Convinced Him Not to Make a Deal With Death Row",
-      "published": "2026-11-19T01:00:00+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=_ZITrE6aZqk",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "RWg0Z__FNLY",
-      "channel": "The Electric Viking",
-      "title": "Subaru Reveals Its First Solo EV Prototype: 510 hp And Built In Half The Usual Time",
-      "published": "2026-11-19T00:45:12+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=RWg0Z__FNLY",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "Y0CCy_7MkcA",
-      "channel": "BBC News",
-      "title": "GTA 6 UK launch LIVE: Countdown, gameplay and reaction | BBC News",
-      "published": "2026-11-19T00:39:16+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=Y0CCy_7MkcA",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "_VXBCcECXJ4",
-      "channel": "AI Revolution",
-      "title": "OpenAI Just Embarrassed Itself With New GPT 6.2 Astra...",
-      "published": "2026-11-19T00:31:26+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=_VXBCcECXJ4",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "YdT-Duj2TLM",
-      "channel": "Reuters",
-      "title": "Market Talk: Anthropic's wealth boom calls for investor caution",
-      "published": "2026-11-19T00:16:25+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=YdT-Duj2TLM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "CeHoPOm-YTI",
-      "channel": "Reuters",
-      "title": "Anthropic IPO to mint thousands of millionaires",
-      "published": "2026-11-19T00:05:29+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=CeHoPOm-YTI",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "R0rXSJmymTc",
-      "channel": "WorldofAI",
-      "title": "Gemini 4 Neon Is Google’s Most Powerful AI Model! BEATS Opus 5.5 & GPT-6.2 (Fully Tested)",
-      "published": "2026-11-18T23:59:15+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=R0rXSJmymTc",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,12 +21015,23 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 5,
+    "feeds_failed": 10,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for Peter Schiff: HTTPError",
+      "Feed failed for CNA Insider: HTTPError",
+      "Feed failed for UpFlip: HTTPError",
+      "Feed failed for Valuetainment: HTTPError",
+      "Feed failed for BBC News: HTTPError",
+      "Feed failed for AI Revolution: HTTPError",
+      "Feed failed for My First Million: HTTPError",
+      "Feed failed for The Electric Viking: HTTPError"
+    ]
   }
 }
