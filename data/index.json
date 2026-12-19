@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-19T05:28:04Z",
-  "last_attempt_at": "2026-12-19T05:28:04Z",
+  "generated_at": "2026-12-19T12:31:43Z",
+  "last_attempt_at": "2026-12-19T12:31:43Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "xisUFJYeGbk",
+      "channel": "CNA Insider",
+      "title": "What happens when a six-year-old’s swimming routine becomes too much?",
+      "published": "2026-12-19T12:00:28+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=xisUFJYeGbk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "xFG7gZWL8tA",
+      "channel": "BBC News",
+      "title": "Spies, hacks and existential threats: A year of AI chaos | BBC News",
+      "published": "2026-12-19T12:00:23+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=xFG7gZWL8tA",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "07OsUuX55_s",
+      "channel": "The Electric Viking",
+      "title": "Musk Says Yes: FSD Transfers Are Coming Back and Owners of Older Teslas Shouldn't Sell Yet",
+      "published": "2026-12-19T11:30:37+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=07OsUuX55_s",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "f7GHDXd9RV4",
+      "channel": "BBC News",
+      "title": "Why have all these cyber attacks been happening? #CyberAttacks #BBCNews",
+      "published": "2026-12-19T10:31:53+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=f7GHDXd9RV4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "N3JAWt1Es6A",
+      "channel": "BBC News",
+      "title": "Impressive Christmas light show in London is AI-generated. #Christmas #London #BBCNews",
+      "published": "2026-12-19T09:55:57+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=N3JAWt1Es6A",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "5aox63nexrY",
+      "channel": "BBC News",
+      "title": "Young Africans hired to play video games for Chinese players. #Gaming #BBCNews",
+      "published": "2026-12-19T08:54:41+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=5aox63nexrY",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "Ci2hisqi5wE",
+      "channel": "WorldofAI",
+      "title": "Claude Opus 5.6 Incoming, Anthropic NERFS Claude, Gemini 4 Silicon & Gemini 4 Helium! AI NEWS",
+      "published": "2026-12-19T08:22:07+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=Ci2hisqi5wE",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "znVDJfSrIeE",
+      "channel": "The Electric Viking",
+      "title": "Australia Backs Plug-In Solar and Batteries for Renters and Apartments as Soon as Possible",
+      "published": "2026-12-19T07:30:19+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=znVDJfSrIeE",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "VlzIpdaLOHQ",
       "channel": "The Electric Viking",
@@ -10,6 +98,17 @@
       "published": "2026-12-19T04:30:30+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=VlzIpdaLOHQ",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "QnhH19LcDSw",
+      "channel": "Reuters",
+      "title": "Mangione sentenced, Chef 'Jacky' funeral, 'Dunesday' | Reuters World News",
+      "published": "2026-12-19T01:48:20+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=QnhH19LcDSw",
       "origin": "subscribed",
       "topic": null,
       "verified": "Recent public channel RSS feed"
@@ -48,12 +147,67 @@
       "verified": "Recent public channel RSS feed"
     },
     {
+      "id": "K_EcmPpjzEs",
+      "channel": "Reuters",
+      "title": "Miniature horses and Santa Claus visit children at Athens Hospital",
+      "published": "2026-12-19T00:27:18+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=K_EcmPpjzEs",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
       "id": "novMdrXVwYY",
       "channel": "BBC News",
       "title": "Is this fake space mission secretly racist? | Top Comment Podcast",
       "published": "2026-12-19T00:00:36+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=novMdrXVwYY",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "9LI6puTmq5Y",
+      "channel": "Reuters",
+      "title": "🎲 'Jumanji: Open World' cast celebrates final film of decades-long series",
+      "published": "2026-12-18T23:39:40+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=9LI6puTmq5Y",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "NHmma0aTIPw",
+      "channel": "Reuters",
+      "title": "Miniature horses, Santa Claus visit children at Athens Hospital",
+      "published": "2026-12-18T23:37:35+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=NHmma0aTIPw",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "JpRNaxGyAbY",
+      "channel": "AI Revolution",
+      "title": "Anthropic's New Model 7 Just Broke Science... Scientists Are STUNNED",
+      "published": "2026-12-18T23:30:55+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=JpRNaxGyAbY",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "CChsouWNcSA",
+      "channel": "Reuters",
+      "title": "LIVE: View outside court after Luigi Mangione sentenced to 35 years",
+      "published": "2026-12-18T23:30:52+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=CChsouWNcSA",
       "origin": "subscribed",
       "topic": null,
       "verified": "Recent public channel RSS feed"
@@ -345,17 +499,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "CChsouWNcSA",
-      "channel": "Reuters",
-      "title": "LIVE: View outside court after Luigi Mangione sentenced to 35 years",
-      "published": "2026-12-18T18:04:24+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=CChsouWNcSA",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "2J7cRGzm48g",
       "channel": "Business Insider",
       "title": "Here's how the director of \"Dune: Part Three\" approached shooting with #IMAX. #villeneuve",
@@ -512,7 +655,7 @@
     {
       "id": "Wb_Jsz4a38c",
       "channel": "The Electric Viking",
-      "title": "I Fact-Checked a Viral Mechanic's Warning About BYD and MG and Found He Doesn't Even Exist",
+      "title": "This Fake AI Mechanic Is Scaring Your Parents Off EVs and Nearly 200,000 People Watched It",
       "published": "2026-12-18T14:00:14+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=Wb_Jsz4a38c",
@@ -19661,149 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "FvqNl5W0ltg",
-      "channel": "The Electric Viking",
-      "title": "China Car Sales Fell 25%—Tesla's Drop Has Context",
-      "published": "2026-11-21T13:00:09+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=FvqNl5W0ltg",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "HsOMm11uzY8",
-      "channel": "CNA Insider",
-      "title": "24-Hour Shift: Inside A Hospital’s Emergency Resus Bay | Inside The Trauma Unit - Part 3",
-      "published": "2026-11-21T13:00:07+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=HsOMm11uzY8",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "3dgFopcBelQ",
-      "channel": "CNA Insider",
-      "title": "Bleeding Liver Or Brain Aneurysm: Which Do Surgeons Fix First? | Inside The Trauma Unit - Part 2",
-      "published": "2026-11-21T13:00:05+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=3dgFopcBelQ",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "YKS34sswxbg",
-      "channel": "BBC News",
-      "title": "AI that builds itself: Golden age or time to panic? | BBC News",
-      "published": "2026-11-21T12:00:39+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=YKS34sswxbg",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "Znu0OKO5llk",
-      "channel": "The Electric Viking",
-      "title": "Tesla Cybercab Now On Sale: Price and Monthly Fee Revealed",
-      "published": "2026-11-21T12:00:31+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=Znu0OKO5llk",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "y_5ToYPT6dQ",
-      "channel": "BBC News",
-      "title": "Filming The Hunger Games was 'intensely bonding,' say new cast. #TheHungerGames #BBCNews",
-      "published": "2026-11-21T11:30:31+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=y_5ToYPT6dQ",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "2axruYEUnZc",
-      "channel": "Reuters",
-      "title": "Mamdani suffers Achilles injury playing soccer",
-      "published": "2026-11-21T10:52:09+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=2axruYEUnZc",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "nY9SNG-Txm8",
-      "channel": "Reuters",
-      "title": "Trump strikes surprisingly optimistic tone on Democrats",
-      "published": "2026-11-21T10:36:27+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=nY9SNG-Txm8",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "OnS3VpqjXqQ",
-      "channel": "The Electric Viking",
-      "title": "Nissan LEAF Batteries Already Help Power Rome Airport",
-      "published": "2026-11-21T10:01:40+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=OnS3VpqjXqQ",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "5IoegAMmgKg",
-      "channel": "BBC News",
-      "title": "Removal of hat inside Fiona the hippo was 'impossible', Cincinnati Zoo says. #BBCNews",
-      "published": "2026-11-21T09:54:48+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=5IoegAMmgKg",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "Ee7dtkeZzCU",
-      "channel": "The Electric Viking",
-      "title": "Tesla Just Passed Waymo In Texas Robotaxi Numbers — After Starting With Only 42",
-      "published": "2026-11-21T09:45:13+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=Ee7dtkeZzCU",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "DcBQnQ0Pad8",
-      "channel": "BBC News",
-      "title": "Donald Trump defends calling Vladimir Putin a 'friend'. #Trump #US #WhiteHouse #Russia #BBCNews",
-      "published": "2026-11-21T09:23:22+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=DcBQnQ0Pad8",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "9amRYIIb5GM",
-      "channel": "BBC News",
-      "title": "’Every minute we can give people is very valuable’ | BBC News",
-      "published": "2026-11-21T09:00:10+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=9amRYIIb5GM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,23 +21015,12 @@
     }
   ],
   "health": {
-    "feeds_successful": 5,
-    "feeds_failed": 10,
+    "feeds_successful": 15,
+    "feeds_failed": 0,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Some sources failed; earlier verified entries retained",
-    "issues": [
-      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
-      "Feed failed for The Aussie Flipper: HTTPError",
-      "Feed failed for Peter Schiff: HTTPError",
-      "Feed failed for CNA Insider: HTTPError",
-      "Feed failed for Reuters: HTTPError",
-      "Feed failed for UpFlip: HTTPError",
-      "Feed failed for AI Revolution: HTTPError",
-      "Feed failed for My First Million: HTTPError",
-      "Feed failed for The B1M: HTTPError",
-      "Feed failed for The Diary Of A CEO: HTTPError"
-    ]
+    "note": "Refresh completed",
+    "issues": []
   }
 }
