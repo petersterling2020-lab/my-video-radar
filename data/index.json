@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-18T22:11:27Z",
-  "last_attempt_at": "2026-12-18T22:11:27Z",
+  "generated_at": "2026-12-19T05:28:04Z",
+  "last_attempt_at": "2026-12-19T05:28:04Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "VlzIpdaLOHQ",
+      "channel": "The Electric Viking",
+      "title": "Geely's First Electric SUVs Land in Vancouver as Canada's Affordable EV Wave Begins for 2027",
+      "published": "2026-12-19T04:30:30+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=VlzIpdaLOHQ",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "ZBSjuW46_Ic",
+      "channel": "BBC News",
+      "title": "Why Donald Trump wants to scrap Daylight Saving Time | The Global Story",
+      "published": "2026-12-19T01:30:33+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=ZBSjuW46_Ic",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "dfWbOfLL5wc",
+      "channel": "BBC News",
+      "title": "Republicans defy Trump over the Epstein Files | BBC Americast",
+      "published": "2026-12-19T00:45:14+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=dfWbOfLL5wc",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "ic8S_BZi1vY",
+      "channel": "The Electric Viking",
+      "title": "CATL Starts Mass Production of Sodium-Ion Grid Batteries That Last 15,000 Cycles and 20 Years",
+      "published": "2026-12-19T00:30:29+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=ic8S_BZi1vY",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "novMdrXVwYY",
+      "channel": "BBC News",
+      "title": "Is this fake space mission secretly racist? | Top Comment Podcast",
+      "published": "2026-12-19T00:00:36+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=novMdrXVwYY",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "1pkS3G0qHA0",
+      "channel": "BBC News",
+      "title": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+      "published": "2026-12-18T23:21:34+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "k7y4dIw47M0",
+      "channel": "Valuetainment",
+      "title": "Mamdani Declares WAR on Amazon. 5,000 Jobs on the Line",
+      "published": "2026-12-18T23:00:17+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=k7y4dIw47M0",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "L5fnuGe3wTo",
+      "channel": "BBC News",
+      "title": "Luigi Mangione jailed for 35 years for gunning down health insurance exec in New York | BBC News",
+      "published": "2026-12-18T22:18:08+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=L5fnuGe3wTo",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "rG7Mad_mw8c",
+      "channel": "BBC News",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO | BBC News",
+      "published": "2026-12-18T22:04:53+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=rG7Mad_mw8c",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "ygZ5BQGrk14",
+      "channel": "Business Insider",
+      "title": "#Spotify started a trend with its year-end #Wrapped. How should #brands approach their own #recaps?",
+      "published": "2026-12-18T21:59:34+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=ygZ5BQGrk14",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "FzawB4_3jsY",
       "channel": "The Electric Viking",
@@ -19694,116 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "a36atq-Dy8A",
-      "channel": "WorldofAI",
-      "title": "GLM 5.5 IS COMING SOON! Claude CRACKS 167-Year-Old Math Problem?! Google Loop & MORE! AI NEWS",
-      "published": "2026-11-21T08:12:26+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=a36atq-Dy8A",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "CC7A112ztss",
-      "channel": "The Electric Viking",
-      "title": "US Carmakers Ask Congress To Ban Chinese Cars For Good — Here's What They Fear",
-      "published": "2026-11-21T07:30:32+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=CC7A112ztss",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "1T4s0efy1no",
-      "channel": "The Electric Viking",
-      "title": "XPeng G6 vs Model Y: AU$14,000 apart in Australia",
-      "published": "2026-11-21T07:00:12+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=1T4s0efy1no",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "MjI5gE46H4w",
-      "channel": "BBC News",
-      "title": "Is social media ruining my relationship? | Top Comment Podcast",
-      "published": "2026-11-21T06:00:40+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=MjI5gE46H4w",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "py9uIgX8UyM",
-      "channel": "Reuters",
-      "title": "Illustrating a year of turmoil inside Iran",
-      "published": "2026-11-21T06:00:19+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=py9uIgX8UyM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "6zsgNSCe6WE",
-      "channel": "Reuters",
-      "title": "Illustrating a year of turmoil inside Iran",
-      "published": "2026-11-21T06:00:10+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=6zsgNSCe6WE",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "yKNDmWfPmGM",
-      "channel": "The Electric Viking",
-      "title": "BYD Made Its Cheapest EV Bigger, Then Cut The Price",
-      "published": "2026-11-21T04:30:03+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=yKNDmWfPmGM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "3Luk5wePunE",
-      "channel": "The Electric Viking",
-      "title": "Used EVs Added About $3,500 as Carmakers Cut Supply",
-      "published": "2026-11-21T03:36:25+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=3Luk5wePunE",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "lQOlQH6nsys",
-      "channel": "Reuters",
-      "title": "LIVE: Celebration of life service for civil rights leader Dolores Huerta",
-      "published": "2026-11-21T03:00:19+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=lQOlQH6nsys",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "xPP7CTHH29c",
-      "channel": "The Electric Viking",
-      "title": "Nissan Is Heading For Its Worst Sales Since 2003 — And One Country Explains Why",
-      "published": "2026-11-21T01:30:30+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=xPP7CTHH29c",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,12 +21015,23 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 5,
+    "feeds_failed": 10,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for Peter Schiff: HTTPError",
+      "Feed failed for CNA Insider: HTTPError",
+      "Feed failed for Reuters: HTTPError",
+      "Feed failed for UpFlip: HTTPError",
+      "Feed failed for AI Revolution: HTTPError",
+      "Feed failed for My First Million: HTTPError",
+      "Feed failed for The B1M: HTTPError",
+      "Feed failed for The Diary Of A CEO: HTTPError"
+    ]
   }
 }
