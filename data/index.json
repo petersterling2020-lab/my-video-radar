@@ -1,8 +1,140 @@
 {
-  "generated_at": "2026-12-20T05:18:29Z",
-  "last_attempt_at": "2026-12-20T05:18:29Z",
+  "generated_at": "2026-12-20T12:37:30Z",
+  "last_attempt_at": "2026-12-20T12:37:30Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "f4QcbuWYc64",
+      "channel": "BBC News",
+      "title": "Israeli right-wing protests against Prime Minister Gadi Eisenkot turn violent | BBC News",
+      "published": "2026-12-20T12:30:19+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=f4QcbuWYc64",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "y5H3tV1KW4o",
+      "channel": "BBC News",
+      "title": "Far-right protests in Tel Aviv against new prime minister turn violent. #Israel #BBCNews",
+      "published": "2026-12-20T12:17:40+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=y5H3tV1KW4o",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "t_T7luZiUmM",
+      "channel": "CNA Insider",
+      "title": "He played through eight grades of piano books in just two weeks",
+      "published": "2026-12-20T12:00:24+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=t_T7luZiUmM",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "_Dx-WFXPfl8",
+      "channel": "BBC News",
+      "title": "Google AI researcher warns of an \"AI Chernobyl\" risk | BBC News",
+      "published": "2026-12-20T11:32:53+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=_Dx-WFXPfl8",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "TUpRlASBhHw",
+      "channel": "The Electric Viking",
+      "title": "Germany Hits 65% Renewable Power With Zero Nuclear – And Now It's Exporting Electricity",
+      "published": "2026-12-20T11:30:20+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=TUpRlASBhHw",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "8xdeoWuR0IU",
+      "channel": "BBC News",
+      "title": "Vance calls out hecklers as he's booed at conservative conference. #BBCNews",
+      "published": "2026-12-20T09:19:21+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=8xdeoWuR0IU",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "fEXXLeAcRWU",
+      "channel": "BBC News",
+      "title": "Effects of Super El Niño being felt across the world | BBC News",
+      "published": "2026-12-20T08:58:49+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=fEXXLeAcRWU",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "N7S-p6r5vik",
+      "channel": "The Electric Viking",
+      "title": "Musk Rules Out a Tesla App Store and Reveals What Owners Get Instead: Is CarPlay Finally Coming?",
+      "published": "2026-12-20T08:30:09+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=N7S-p6r5vik",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "Dq2AO0RrYPc",
+      "channel": "WorldofAI",
+      "title": "Meta’s Muse Glimmer 1.5 30B IS INSANE! Is It Better Than Qwen 4 35B? (Full Test)",
+      "published": "2026-12-20T07:15:00+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=Dq2AO0RrYPc",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "01ej-KWWpRQ",
+      "channel": "Peter Schiff",
+      "title": "A White-Collar Job Apocalypse Is Coming... The Firing Starts Next Year",
+      "published": "2026-12-20T06:50:22+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=01ej-KWWpRQ",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "FcBg2gP9Rkk",
+      "channel": "The Electric Viking",
+      "title": "Zeekr 7GT Electric Wagon Takes 2,000 Orders in 8 Days From A$55,900 (US$36,900) in Australia",
+      "published": "2026-12-20T04:30:15+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=FcBg2gP9Rkk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "OD27zB7VaMk",
+      "channel": "The Aussie Flipper",
+      "title": "This is why I’ll NEVER miss a flea market ",
+      "published": "2026-12-20T01:43:56+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=OD27zB7VaMk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "G2aREWJP0Og",
       "channel": "AI Revolution",
@@ -10,6 +142,17 @@
       "published": "2026-12-20T01:28:24+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=G2aREWJP0Og",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "JF64KjRbyYc",
+      "channel": "The Electric Viking",
+      "title": "40 Times Bigger Than Any Floating Wind Farm Today: The 3.6 GW Giant Just Got the Go-Ahead",
+      "published": "2026-12-20T00:30:18+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=JF64KjRbyYc",
       "origin": "subscribed",
       "topic": null,
       "verified": "Recent public channel RSS feed"
@@ -435,7 +578,7 @@
     {
       "id": "novMdrXVwYY",
       "channel": "BBC News",
-      "title": "Is this fake space mission secretly racist? | Top Comment Podcast",
+      "title": "Was Nicky Hilton cancelled for being rich? | Top Comment Podcast",
       "published": "2026-12-19T00:00:36+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=novMdrXVwYY",
@@ -19661,149 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "At0-RFwmgvs",
-      "channel": "BBC News",
-      "title": "Meet the students who built underwater robot to map the ice below | BBC News",
-      "published": "2026-11-22T10:00:08+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=At0-RFwmgvs",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "HTP6lMTvBhs",
-      "channel": "The Electric Viking",
-      "title": "Using Your Tesla to Power Your House? My Update Warning",
-      "published": "2026-11-22T09:45:03+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=HTP6lMTvBhs",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "MVW_iAl5xSU",
-      "channel": "BBC News",
-      "title": "Mexican drug lord 'El Chapo Isidro' on FBI's 10 most wanted list arrested in shoot-out. #BBCNews",
-      "published": "2026-11-22T09:36:36+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=MVW_iAl5xSU",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "B0TVIDs-AmI",
-      "channel": "The Electric Viking",
-      "title": "Mining Giant Rio Tinto Says Coal Has No Chance To Compete — And Bets Billions On It",
-      "published": "2026-11-22T09:30:32+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=B0TVIDs-AmI",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "73B6ivC3iCs",
-      "channel": "BBC News",
-      "title": "Is the UK ready to reopen the Brexit debate? | BBC Newscast",
-      "published": "2026-11-22T08:28:57+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=73B6ivC3iCs",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "LffHaDvUeXo",
-      "channel": "The Electric Viking",
-      "title": "Renewables Beat Coal On Cost By Up To 50%, Study Finds",
-      "published": "2026-11-22T06:30:32+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=LffHaDvUeXo",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "0ga9LZ7Grn8",
-      "channel": "The Electric Viking",
-      "title": "Tesla passes Waymo on Texas's authorised vehicle list",
-      "published": "2026-11-22T06:09:24+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=0ga9LZ7Grn8",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "cUuVObUqbn0",
-      "channel": "WorldofAI",
-      "title": "Inkling 2 Mini Is INSANE! NEW 26B Local AI Model BEATS Qwen 3.8 27B! (Fully Tested)",
-      "published": "2026-11-22T05:00:39+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=cUuVObUqbn0",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "tFSxdZYG8iE",
-      "channel": "The Aussie Flipper",
-      "title": "I NEVER thought this would happen at the flea market",
-      "published": "2026-11-22T04:53:50+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=tFSxdZYG8iE",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "v476m91UXbs",
-      "channel": "The Electric Viking",
-      "title": "One Starship Just Did the Work of 10 Falcon 9 Launches",
-      "published": "2026-11-22T03:30:22+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=v476m91UXbs",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "_4NZedIB55o",
-      "channel": "AI Revolution",
-      "title": "It Happened... The AI Bubble Just Cracked (Worst Week For AI Ever)",
-      "published": "2026-11-22T01:24:39+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=_4NZedIB55o",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "enxmgK7duuk",
-      "channel": "The Electric Viking",
-      "title": "Leapmotor Is Now Building EVs Inside Europe — With Help From A Surprising Partner",
-      "published": "2026-11-22T00:30:00+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=enxmgK7duuk",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "HNU63uQw0Rc",
-      "channel": "BBC News",
-      "title": "UN climate talks could end without agreement | BBC News",
-      "published": "2026-11-22T00:01:28+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=HNU63uQw0Rc",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,17 +21015,12 @@
     }
   ],
   "health": {
-    "feeds_successful": 11,
-    "feeds_failed": 4,
+    "feeds_successful": 15,
+    "feeds_failed": 0,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Some sources failed; earlier verified entries retained",
-    "issues": [
-      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
-      "Feed failed for The Aussie Flipper: HTTPError",
-      "Feed failed for UpFlip: HTTPError",
-      "Feed failed for The Electric Viking: HTTPError"
-    ]
+    "note": "Refresh completed",
+    "issues": []
   }
 }
