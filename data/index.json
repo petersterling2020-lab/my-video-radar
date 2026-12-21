@@ -1,8 +1,85 @@
 {
-  "generated_at": "2026-12-20T21:45:58Z",
-  "last_attempt_at": "2026-12-20T21:45:58Z",
+  "generated_at": "2026-12-21T05:54:43Z",
+  "last_attempt_at": "2026-12-21T05:54:43Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "laBVWTv_Hz0",
+      "channel": "Reuters",
+      "title": "Peruvian families bury landslide victims",
+      "published": "2026-12-21T05:32:20+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=laBVWTv_Hz0",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "fHH6WgLLBuk",
+      "channel": "My First Million",
+      "title": "The Wildest YC Rejection Ever",
+      "published": "2026-12-21T04:30:08+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=fHH6WgLLBuk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "Lk3rmsZe4dk",
+      "channel": "BBC News",
+      "title": "Russia and Ukraine exchange strikes before holiday truce | BBC News",
+      "published": "2026-12-21T03:38:26+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=Lk3rmsZe4dk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "Uqo6CnSGLxI",
+      "channel": "BBC News",
+      "title": "At least one killed as tens of thousands of Hezbollah supporters rally in Beirut | BBC News",
+      "published": "2026-12-21T01:45:18+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=Uqo6CnSGLxI",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "dzVDiVgF9XU",
+      "channel": "AI Revolution",
+      "title": "OpenAI Just Nuked Math Again... Only 3 Problems Are LEFT",
+      "published": "2026-12-21T01:06:33+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=dzVDiVgF9XU",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "MQAk1cqpGTQ",
+      "channel": "BBC News",
+      "title": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+      "published": "2026-12-21T00:15:56+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=MQAk1cqpGTQ",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "j0-ZTDelbRk",
+      "channel": "My First Million",
+      "title": "How Bad Is Japan's Loneliness Epidemic?",
+      "published": "2026-12-20T23:48:41+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=j0-ZTDelbRk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "0hJR-wgGTpQ",
       "channel": "The Electric Viking",
@@ -19727,83 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "cVHQkLkcTu0",
-      "channel": "BBC News",
-      "title": "Climate talks have failed but what does that mean for us all? #Climate #BBCNews",
-      "published": "2026-11-22T17:47:22+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=cVHQkLkcTu0",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "JVnf9BHi0cU",
-      "channel": "The Electric Viking",
-      "title": "Canada's PM Meets Xi To Talk Chinese EV Factories — But Says Don't Expect Them Soon",
-      "published": "2026-11-22T17:45:35+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=JVnf9BHi0cU",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "hq4e6qh9Rkc",
-      "channel": "Reuters",
-      "title": "No to a 'COP that greenwashes fossil fuels': climate talks collapse",
-      "published": "2026-11-22T17:30:48+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=hq4e6qh9Rkc",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "KEjjCToAjCk",
-      "channel": "UpFlip",
-      "title": "Help Me Decide! Is This a Good Business or a TERRIBLE Idea?!",
-      "published": "2026-11-22T17:15:39+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=KEjjCToAjCk",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "5XwfXHAWTjo",
-      "channel": "Reuters",
-      "title": "Fifty people remain missing after a fire at an Indonesian candy factory",
-      "published": "2026-11-22T17:09:52+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=5XwfXHAWTjo",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "tZ3UdliDgC4",
-      "channel": "Reuters",
-      "title": "🎬 Maya Hawke on why 'The Hunger Games' resonates",
-      "published": "2026-11-22T17:00:39+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=tZ3UdliDgC4",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "HmDdYE2UYkg",
-      "channel": "BBC News",
-      "title": "Former UK prime ministers Theresa May and Tony Blair weigh in on UK-EU reset deal | BBC Newscast",
-      "published": "2026-11-22T17:00:29+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=HmDdYE2UYkg",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,12 +21015,15 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 13,
+    "feeds_failed": 2,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for The Electric Viking: HTTPError"
+    ]
   }
 }
