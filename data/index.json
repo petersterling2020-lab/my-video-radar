@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-22T23:18:58Z",
-  "last_attempt_at": "2026-12-22T23:18:58Z",
+  "generated_at": "2026-12-23T06:16:24Z",
+  "last_attempt_at": "2026-12-23T06:16:24Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "_oBF8XqxoJA",
+      "channel": "AI Revolution",
+      "title": "Claude Opus 5.6 Is Out... The SMARTEST And DUMBEST AI At The Same Time",
+      "published": "2026-12-22T23:28:05+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=_oBF8XqxoJA",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "Ubfavhc8ccY",
       "channel": "BBC News",
@@ -19793,17 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "unf6XwAA3SA",
-      "channel": "Reuters",
-      "title": "LIVE: DOJ announces the results of cyber fraud crackdown",
-      "published": "2026-11-24T19:26:54+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=unf6XwAA3SA",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,12 +21015,25 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 3,
+    "feeds_failed": 12,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for CNA Insider: HTTPError",
+      "Feed failed for Reuters: HTTPError",
+      "Feed failed for UpFlip: HTTPError",
+      "Feed failed for Valuetainment: HTTPError",
+      "Feed failed for BBC News: HTTPError",
+      "Feed failed for WorldofAI: HTTPError",
+      "Feed failed for My First Million: HTTPError",
+      "Feed failed for The B1M: HTTPError",
+      "Feed failed for The Electric Viking: HTTPError",
+      "Feed failed for The Diary Of A CEO: HTTPError"
+    ]
   }
 }
