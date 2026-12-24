@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-23T23:14:32Z",
-  "last_attempt_at": "2026-12-23T23:14:32Z",
+  "generated_at": "2026-12-24T06:23:53Z",
+  "last_attempt_at": "2026-12-24T06:23:53Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "0VceWZPnrwU",
+      "channel": "BBC News",
+      "title": "Christmas ceasefire in Ukraine after at least 14 killed in Russian airstrikes | BBC News",
+      "published": "2026-12-23T23:49:31+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=0VceWZPnrwU",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "cfTbvFGOU9k",
       "channel": "Valuetainment",
@@ -19793,17 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "BVoyGhasifc",
-      "channel": "BBC News",
-      "title": "\"Is that the reason why I've never had children?\" asks nuclear test veteran's daughter. #BBCNews",
-      "published": "2026-11-25T19:41:57+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=BVoyGhasifc",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,12 +21015,25 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 2,
+    "feeds_failed": 13,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for Business Insider: HTTPError",
+      "Feed failed for Peter Schiff: HTTPError",
+      "Feed failed for CNA Insider: HTTPError",
+      "Feed failed for Reuters: HTTPError",
+      "Feed failed for UpFlip: HTTPError",
+      "Feed failed for Valuetainment: HTTPError",
+      "Feed failed for AI Revolution: HTTPError",
+      "Feed failed for WorldofAI: HTTPError",
+      "Feed failed for My First Million: HTTPError",
+      "Feed failed for The Electric Viking: HTTPError"
+    ]
   }
 }
