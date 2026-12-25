@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T18:56:51Z",
-  "last_attempt_at": "2026-12-24T18:56:51Z",
+  "generated_at": "2026-12-25T06:27:34Z",
+  "last_attempt_at": "2026-12-25T06:27:34Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
     {
@@ -21015,12 +21015,25 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 1,
+    "feeds_failed": 14,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for Business Insider: HTTPError",
+      "Feed failed for CNA Insider: HTTPError",
+      "Feed failed for Reuters: HTTPError",
+      "Feed failed for UpFlip: HTTPError",
+      "Feed failed for Valuetainment: HTTPError",
+      "Feed failed for BBC News: HTTPError",
+      "Feed failed for AI Revolution: HTTPError",
+      "Feed failed for WorldofAI: HTTPError",
+      "Feed failed for My First Million: HTTPError",
+      "Feed failed for The B1M: HTTPError"
+    ]
   }
 }
