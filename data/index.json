@@ -1,8 +1,85 @@
 {
-  "generated_at": "2026-12-26T06:14:38Z",
-  "last_attempt_at": "2026-12-26T06:14:38Z",
+  "generated_at": "2026-12-26T13:26:51Z",
+  "last_attempt_at": "2026-12-26T13:26:51Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "5RdZOFvS1Wg",
+      "channel": "The Electric Viking",
+      "title": "BYD's 5-Minute Megawatt Chargers Are Running Low at Busy Stations – BYD's Quiet Fix",
+      "published": "2026-12-26T11:30:32+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=5RdZOFvS1Wg",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "SljOjC-VcTg",
+      "channel": "BBC News",
+      "title": "Russia strikes Kyiv as Christmas ceasefire ends. #Ukraine #Kyiv #Russia #BBCNews",
+      "published": "2026-12-26T10:06:36+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=SljOjC-VcTg",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "KkEFoKS8Ag4",
+      "channel": "Reuters",
+      "title": "Inside one of the world's most futuristic libraries",
+      "published": "2026-12-26T10:00:05+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=KkEFoKS8Ag4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "0TaEu2Oxlx0",
+      "channel": "BBC News",
+      "title": "Explosions inside Ukraine shortly after Christmas ceasefire with Russia ends | BBC News",
+      "published": "2026-12-26T09:10:18+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=0TaEu2Oxlx0",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "xvWJOQM_ee8",
+      "channel": "The Electric Viking",
+      "title": "Preheating Your EV While Plugged In Can Add Up to 142 km of Winter Range, New Lab Tests Show",
+      "published": "2026-12-26T09:00:39+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=xvWJOQM_ee8",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "HFcR6gN6pnw",
+      "channel": "WorldofAI",
+      "title": "How to Make Anime With AI (Full Kling 4.5 Tutorial)",
+      "published": "2026-12-26T07:09:51+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=HFcR6gN6pnw",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "yxE-zGGq7cs",
+      "channel": "BBC News",
+      "title": "Is your brain creating your reality? | BBC Radical",
+      "published": "2026-12-26T06:00:01+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=yxE-zGGq7cs",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "YmqM3_oYKVk",
       "channel": "The Electric Viking",
@@ -17,10 +94,54 @@
     {
       "id": "9IeJitSEwB4",
       "channel": "The Electric Viking",
-      "title": "Germany's Record Power Price Spike Explained – Just 2 GW Of Batteries Would Have Slashed It",
+      "title": "Power Prices Hit An All-Time Record In Germany – The Fix Isn't Nuclear Or Coal, It's Batteries",
       "published": "2026-12-26T01:30:13+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=9IeJitSEwB4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "zXQs1Qo6xU4",
+      "channel": "Reuters",
+      "title": "China's lab-grown diamond boom shakes global industry",
+      "published": "2026-12-26T01:27:38+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=zXQs1Qo6xU4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "oRk_oLqgVv8",
+      "channel": "Reuters",
+      "title": "🏈 Superman actor David Corenswet plays another hero in 'Mr. Irrelevant'",
+      "published": "2026-12-25T23:00:16+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=oRk_oLqgVv8",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "cX55MkOifB4",
+      "channel": "AI Revolution",
+      "title": "Anthropic's New MODEL 9 Is Terrifying... It's Bigger Than AGI",
+      "published": "2026-12-25T22:49:43+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=cX55MkOifB4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "zewfStkpwss",
+      "channel": "Valuetainment",
+      "title": "Would Ending the Israel Conflict Bring PEACE?",
+      "published": "2026-12-25T22:00:17+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=zewfStkpwss",
       "origin": "subscribed",
       "topic": null,
       "verified": "Recent public channel RSS feed"
@@ -37,12 +158,45 @@
       "verified": "Recent public channel RSS feed"
     },
     {
+      "id": "bQYoN4lqh9U",
+      "channel": "Reuters",
+      "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
+      "published": "2026-12-25T20:34:59+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=bQYoN4lqh9U",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "1HqEes3tQo4",
+      "channel": "Reuters",
+      "title": "Ukrainians gather at Kyiv Christmas tree during temporary ceasefire",
+      "published": "2026-12-25T19:41:44+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=1HqEes3tQo4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
       "id": "nBgpxhNsJzk",
       "channel": "BBC News",
       "title": "How can you tell if your wrapping paper is recyclable? #BBCNews",
       "published": "2026-12-25T19:00:00+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=nBgpxhNsJzk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "pm3qpjZoLsI",
+      "channel": "Reuters",
+      "title": "Ukrainian boy sees first Christmas tree amid holiday ceasefire",
+      "published": "2026-12-25T18:42:18+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=pm3qpjZoLsI",
       "origin": "subscribed",
       "topic": null,
       "verified": "Recent public channel RSS feed"
@@ -2195,7 +2349,7 @@
     {
       "id": "qVH20w4-Vyc",
       "channel": "Business Insider",
-      "title": "Tacos, Microchips, Drones: The 12 Best Business Insider Videos Of 2026",
+      "title": "The 12 Best Business Insider Docs Of 2026",
       "published": "2026-12-22T16:21:15+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=qVH20w4-Vyc",
@@ -19650,160 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "h7obQwQWOds",
-      "channel": "BBC News",
-      "title": "Zelensky questions 'strange' Trump-Putin friendship | BBC News",
-      "published": "2026-11-27T02:51:37+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=h7obQwQWOds",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "q340LbMRoU8",
-      "channel": "BBC News",
-      "title": "Major Thanksgiving storm brings flooding, flight delays across US. #BBCNews",
-      "published": "2026-11-27T02:35:01+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=q340LbMRoU8",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "A93VyVXdvq8",
-      "channel": "The Electric Viking",
-      "title": "Tesla plans up to 10 times as many Cybercabs as Model Ys",
-      "published": "2026-11-27T02:00:11+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=A93VyVXdvq8",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "d5pbml1ynxs",
-      "channel": "AI Revolution",
-      "title": "Anthropic Just Fired Back At OpenAI... And Exposed The Lie Every AI Lab Is Telling",
-      "published": "2026-11-27T00:37:07+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=d5pbml1ynxs",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "Cz00voInBHw",
-      "channel": "Reuters",
-      "title": "Malls make a comeback as shoppers seek more than deals",
-      "published": "2026-11-27T00:06:30+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=Cz00voInBHw",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "rgvYikUR5lA",
-      "channel": "The Electric Viking",
-      "title": "Chery Stockman: 470 horsepower, with electric doing the heavy lifting",
-      "published": "2026-11-27T00:00:18+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=rgvYikUR5lA",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "0rHH_KafOyM",
-      "channel": "The Electric Viking",
-      "title": "Tesla Beats BP For Biggest Charging Site, Count Revealed",
-      "published": "2026-11-26T23:45:18+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=0rHH_KafOyM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "lJc5rqFwkzo",
-      "channel": "Reuters",
-      "title": "Powerful storm triggers flooding on US East Coast",
-      "published": "2026-11-26T23:30:38+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=lJc5rqFwkzo",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "RSPGm116vHw",
-      "channel": "Reuters",
-      "title": "Heartbroken mother returns to site of Hong Kong fire one year later",
-      "published": "2026-11-26T23:19:01+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=RSPGm116vHw",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "u8z0aTy6RPA",
-      "channel": "BBC News",
-      "title": "The '80s Campaign That Still Haunts US Parents | The Global Story",
-      "published": "2026-11-26T22:45:38+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=u8z0aTy6RPA",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "OdBSU_M2ygM",
-      "channel": "Peter Schiff",
-      "title": "The Pilgrims Tried Socialism First... Half of Them Died",
-      "published": "2026-11-26T22:40:13+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=OdBSU_M2ygM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "7YYItbh_pPE",
-      "channel": "Reuters",
-      "title": "Heartbroken mother returns to site of Hong Kong fire one year later | REUTERS",
-      "published": "2026-11-26T22:12:28+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=7YYItbh_pPE",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "89ijPdnohiw",
-      "channel": "The Electric Viking",
-      "title": "Tesla's Shanghai output rose despite falling China sales",
-      "published": "2026-11-26T22:00:22+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=89ijPdnohiw",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "MpEcr0JLRTU",
-      "channel": "BBC News",
-      "title": "Kuwait drone strike kills two Italian nationals | BBC News",
-      "published": "2026-11-26T22:00:19+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=MpEcr0JLRTU",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,24 +21015,12 @@
     }
   ],
   "health": {
-    "feeds_successful": 4,
-    "feeds_failed": 11,
+    "feeds_successful": 15,
+    "feeds_failed": 0,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Some sources failed; earlier verified entries retained",
-    "issues": [
-      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
-      "Feed failed for The Aussie Flipper: HTTPError",
-      "Feed failed for Business Insider: HTTPError",
-      "Feed failed for CNA Insider: HTTPError",
-      "Feed failed for Reuters: HTTPError",
-      "Feed failed for UpFlip: HTTPError",
-      "Feed failed for Valuetainment: HTTPError",
-      "Feed failed for AI Revolution: HTTPError",
-      "Feed failed for WorldofAI: HTTPError",
-      "Feed failed for My First Million: HTTPError",
-      "Feed failed for The B1M: HTTPError"
-    ]
+    "note": "Refresh completed",
+    "issues": []
   }
 }
