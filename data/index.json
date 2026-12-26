@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-25T18:50:46Z",
-  "last_attempt_at": "2026-12-25T18:50:46Z",
+  "generated_at": "2026-12-26T06:14:38Z",
+  "last_attempt_at": "2026-12-26T06:14:38Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "YmqM3_oYKVk",
+      "channel": "The Electric Viking",
+      "title": "Tesla Just Rebuilt the Model 3 and Model Y Line-Up Online – New Prices, Ranges and What's Gone",
+      "published": "2026-12-26T05:30:18+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=YmqM3_oYKVk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "9IeJitSEwB4",
+      "channel": "The Electric Viking",
+      "title": "Germany's Record Power Price Spike Explained – Just 2 GW Of Batteries Would Have Slashed It",
+      "published": "2026-12-26T01:30:13+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=9IeJitSEwB4",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "2cJYJczAbl0",
+      "channel": "The Electric Viking",
+      "title": "Fox ESS Avocado: New All-In-One Home Battery Takes Double The Solar – Sizes & Availability Revealed",
+      "published": "2026-12-25T21:30:26+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=2cJYJczAbl0",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "nBgpxhNsJzk",
+      "channel": "BBC News",
+      "title": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+      "published": "2026-12-25T19:00:00+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=nBgpxhNsJzk",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "pWmGhM_uUF0",
       "channel": "Reuters",
@@ -853,7 +897,7 @@
     {
       "id": "9dIkNDCLSbk",
       "channel": "The Electric Viking",
-      "title": "Lend to a Solar Project From $10? Here's How It Works",
+      "title": "Everyday People Are Now Funding Solar Farms. Here's How It Works",
       "published": "2026-12-24T08:51:56+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=9dIkNDCLSbk",
@@ -19760,50 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "8dCFusLZ90o",
-      "channel": "BBC News",
-      "title": "Democrats go after Nvidia CEO Jensen Huang | BBC Americast",
-      "published": "2026-11-26T21:00:05+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=8dCFusLZ90o",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "LVja1L8W7WM",
-      "channel": "The Diary Of A CEO",
-      "title": "THERE'S A 90% CHANCE THIS KILLS EVERYBODY",
-      "published": "2026-11-26T20:58:36+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=LVja1L8W7WM",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "GfRCweEm9Rc",
-      "channel": "Reuters",
-      "title": "US malls make a comeback as shoppers seek more than deals | REUTERS",
-      "published": "2026-11-26T20:56:16+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=GfRCweEm9Rc",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "8dTxzJZV5uI",
-      "channel": "The Electric Viking",
-      "title": "LG Locks In 720,000 Tonnes Of Battery Materials — With LFP Made In Korea, Not China",
-      "published": "2026-11-26T20:45:17+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=8dTxzJZV5uI",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,12 +21015,24 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 4,
+    "feeds_failed": 11,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for Business Insider: HTTPError",
+      "Feed failed for CNA Insider: HTTPError",
+      "Feed failed for Reuters: HTTPError",
+      "Feed failed for UpFlip: HTTPError",
+      "Feed failed for Valuetainment: HTTPError",
+      "Feed failed for AI Revolution: HTTPError",
+      "Feed failed for WorldofAI: HTTPError",
+      "Feed failed for My First Million: HTTPError",
+      "Feed failed for The B1M: HTTPError"
+    ]
   }
 }
