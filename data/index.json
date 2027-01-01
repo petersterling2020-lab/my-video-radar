@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-12-31T19:59:15Z",
-  "last_attempt_at": "2026-12-31T19:59:15Z",
+  "generated_at": "2027-01-01T07:15:11Z",
+  "last_attempt_at": "2027-01-01T07:15:11Z",
   "source": "Public YouTube RSS feeds; API search optional; prior snapshots retained",
   "subscriptions": [
+    {
+      "id": "CwNl5wu32fs",
+      "channel": "BBC News",
+      "title": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
+      "published": "2027-01-01T00:37:47+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=CwNl5wu32fs",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "zaBYQWhoE4w",
+      "channel": "BBC News",
+      "title": "How is 2027 being welcomed around the world? | BBC News",
+      "published": "2026-12-31T20:45:23+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=zaBYQWhoE4w",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
+    {
+      "id": "ThjraH79bJo",
+      "channel": "BBC News",
+      "title": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+      "published": "2026-12-31T19:53:41+00:00",
+      "precision": "second",
+      "url": "https://www.youtube.com/watch?v=ThjraH79bJo",
+      "origin": "subscribed",
+      "topic": null,
+      "verified": "Recent public channel RSS feed"
+    },
     {
       "id": "HE_PqF9egwk",
       "channel": "Reuters",
@@ -50,7 +83,7 @@
     {
       "id": "k_apzG4ptG0",
       "channel": "BBC News",
-      "title": "Why is the US banning Chinese cars? | BBC News",
+      "title": "Why is America so worried about Chinese cars? | BBC News",
       "published": "2026-12-31T19:15:50+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=k_apzG4ptG0",
@@ -347,7 +380,7 @@
     {
       "id": "H55Sj1pqkcU",
       "channel": "BBC News",
-      "title": "The fake terrorist who helped stop a massacre | BBC News",
+      "title": "How close was Britain to its deadliest terror attack? | BBC News",
       "published": "2026-12-31T13:00:28+00:00",
       "precision": "second",
       "url": "https://www.youtube.com/watch?v=H55Sj1pqkcU",
@@ -19771,39 +19804,6 @@
       "verified": "Recent public channel RSS feed"
     },
     {
-      "id": "0ULWNjD93eU",
-      "channel": "Reuters",
-      "title": "LIVE: Fires break out as Hezbollah supporters rally in Beirut",
-      "published": "2026-12-01T20:19:15+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=0ULWNjD93eU",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "mdgOc0-hTqE",
-      "channel": "Reuters",
-      "title": "LIVE: Israelis rally outside Knesset demonstrating against coalition",
-      "published": "2026-12-01T20:17:53+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=mdgOc0-hTqE",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
-      "id": "uvg7a5ctFc0",
-      "channel": "BBC News",
-      "title": "Why is North Korea's Kim Jong Un visiting China? #NorthKorea #China #BBCNews",
-      "published": "2026-12-01T20:10:55+00:00",
-      "precision": "second",
-      "url": "https://www.youtube.com/watch?v=uvg7a5ctFc0",
-      "origin": "subscribed",
-      "topic": null,
-      "verified": "Recent public channel RSS feed"
-    },
-    {
       "id": "q9TB_zfgF4c",
       "channel": "NicheToolkits",
       "title": "AI Budget Spreadsheet: Let ChatGPT, Claude or Gemini Fill In Your Paycheck Budget",
@@ -21015,12 +21015,25 @@
     }
   ],
   "health": {
-    "feeds_successful": 15,
-    "feeds_failed": 0,
+    "feeds_successful": 1,
+    "feeds_failed": 14,
     "key_configured": false,
     "newly_resolved": 0,
     "niche_search_results": 0,
-    "note": "Refresh completed",
-    "issues": []
+    "note": "Some sources failed; earlier verified entries retained",
+    "issues": [
+      "Feed failed for The Savvy Couple - Kelan & Brittany: HTTPError",
+      "Feed failed for The Aussie Flipper: HTTPError",
+      "Feed failed for Business Insider: HTTPError",
+      "Feed failed for Peter Schiff: HTTPError",
+      "Feed failed for CNA Insider: HTTPError",
+      "Feed failed for Reuters: HTTPError",
+      "Feed failed for UpFlip: HTTPError",
+      "Feed failed for Valuetainment: HTTPError",
+      "Feed failed for AI Revolution: HTTPError",
+      "Feed failed for WorldofAI: HTTPError",
+      "Feed failed for My First Million: HTTPError",
+      "Feed failed for The B1M: HTTPError"
+    ]
   }
 }
